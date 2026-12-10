@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AETRYONX</title>
+    <title>Plataforma Digital Premium</title>
     <style>
         /* --- VARIABLES DE DISEÑO (Paleta Minimalista y Oscura) --- */
         :root {
@@ -287,7 +287,38 @@
             border: 1px solid var(--card-border);
             height: 320px;
         }
+         .btn-certificacion {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 25px;
+    background: linear-gradient(135deg, #12345a, #0879b9);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
 
+.btn-certificacion:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(18, 52, 90, 0.25);
+}
+
+.pdf-img {
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.pdf-img img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
         .responsive-img {
             width: 100%;
             height: 100%;
@@ -461,7 +492,8 @@
             <ul class="nav-links">
                 <li><a href="#" class="active">Inicio</a></li>
                 <li><a href="#caracteristicas">Identidad Corporativa</a></li>
-                <li><a href="#proyecto">Nuestras Capacidades</a></li>
+                <li><a href="#proyecto">Nuestras Capacidades</a></li> 
+                 <li><a href="#certificaciones">Certificaciones</a></li>
                 <li><a href="#registro" class="nav-cta">Registrarse</a></li>
             </ul>
         </div>
@@ -546,7 +578,105 @@
                 <p>Sistemas avanzados destinados a la supervisión y optimización de procesos.</p>
             </div>
         </section>
+ <!-- Bloque Asimétrico con Imagen -->
+   <section id="certificaciones" class="detail-section">
+    <div class="detail-content">
+        <h2>Certificaciones</h2>
+       
+      <!-- <button type="button" id="btnCertificacion"
+        onclick="mostrarCertificacion()">
+    Ver certificación-----
+</button>-->
+    </div>
+<div class="certificacion-item">
+ <h3><center>Petróleos Mexicanos</center></h3>
 
+        <p>
+            En AETRYONX S A P I DE CV contamos con registro vigente
+            como proveedores de Petróleos Mexicanos (PEMEX) a través
+            de la Herramienta Integral de Información de Proveedores
+            (HIIP), bajo el ID 161051 y clave AET2606268E0.
+            Esta acreditación, emitida el 30 de octubre de 2026 con
+            vigencia de 365 días naturales, respalda nuestro
+            cumplimiento, formalidad y capacidad operativa para
+            colaborar en proyectos y suministros dentro del sector energético.
+        </p>
+    <button class="btn-certificacion"
+            onclick="mostrarCertificacion('cert1', this)">
+        📄 Ver certificación
+    </button>
+
+    <div id="cert1" class="pdf-img" style="display:none;">
+        <img src="https://lh3.googleusercontent.com/d/1uQjekf_oITl6fViMpBLnYrcHIHt0oneq" alt="Certificación PEMEX">
+    </div>
+</div>
+<div class="certificacion-item">
+ <h3><center>Norma NMX-CC-9001-IMNC-2015</center></h3>
+
+        <p>
+           En AETRYONX S.A.P.I DE C.V. contamos con certificación bajo la norma NMX-CC-9001-IMNC-2015 (ISO 9001 : 2015), evaluada por ATQ (American Total Quality S.C.) bajo el certificado número 1189, expedido el 26 de junio de 2026 y vigente hasta el 26 de junio de 2028. Este respaldo avala nuestro sistema de gestión en el diseño, desarrollo, integración, comercialización, implementación, operación, soporte técnico y mejora continua de plataformas de software, sistemas inteligentes y soluciones digitales para el monitoreo de variables operativas, detección temprana de fugas, integridad mecánica, confiabilidad operacional, gestión de activos, mantenimiento predictivo, analítica avanzada, inteligencia artificial y transformación digital de instalaciones industriales e infraestructura energética.
+        </p>
+    <button class="btn-certificacion"
+            onclick="mostrarCertificacion('cert2', this)">
+        📄 Ver certificación
+    </button>
+
+    <div id="cert2" class="pdf-img" style="display:none;">
+        <img src="https://lh3.googleusercontent.com/d/1MRZl-N44dkHGIKsGG1BxKBJEdOJPxj-K" alt="Certificación 2">
+    </div> </div>
+</div>
+<div class="certificacion-item">
+ <h3><center>NMX-SAA-14001-IMNC-2015 (ISO 14001 : 2015)</center></h3>
+
+        <p>
+            En AETRYONX S.A.P.I DE C.V. contamos con certificación ambiental bajo la norma NMX-SAA-14001-IMNC-2015 (ISO 14001 : 2015), evaluada por ATQ (American Total Quality S.C.) con el certificado número 1190, expedido el 26 de junio de 2026 y vigente hasta el 26 de junio de 2028. Este aval respalda nuestro sistema de gestión ambiental aplicado al diseño, desarrollo, integración, comercialización, implementación, operación, soporte técnico y mejora continua de plataformas de software, sistemas inteligentes y soluciones digitales para el monitoreo de variables operativas, detección temprana de fugas, monitoreo de integridad mecánica, confiabilidad operacional, gestión de activos, mantenimiento predictivo, analítica avanzada, inteligencia artificial y transformación digital de instalaciones industriales e infraestructura energética.
+        </p>
+    <button class="btn-certificacion"
+            onclick="mostrarCertificacion('cert3', this)">
+        📄 Ver certificación
+    </button>
+
+    <div id="cert3" class="pdf-img" style="display:none;">
+        <img src="https://lh3.googleusercontent.com/d/1xJKm2njBVVeJEQN8eXiCpTJRbYoNvmDp" alt="Certificación 3">
+    </div>
+</div>
+<div class="certificacion-item">
+ <h3><center>NMX-SAST-45001-IMNC-2018 (ISO 45001 : 2018)</center></h3>
+
+        <p>
+           En AETRYONX S.A.P.I DE C.V. contamos con certificación en gestión de seguridad y salud en el trabajo bajo la norma NMX-SAST-45001-IMNC-2018 (ISO 45001 : 2018), evaluada por ATQ (American Total Quality S.C.) con el certificado número 1191, expedido el 26 de junio de 2026 y vigente hasta el 26 de junio de 2028. Este aval respalda nuestro sistema de gestión aplicado al diseño, desarrollo, integración, comercialización, implementación, operación, soporte técnico y mejora continua de plataformas de software, sistemas inteligentes y soluciones digitales para el monitoreo de variables operativas, detección temprana de fugas, monitoreo de integridad mecánica, confiabilidad operacional, gestión de activos, mantenimiento predictivo, analítica avanzada, inteligencia artificial y transformación digital de instalaciones industriales e infraestructura energética.
+        </p>
+    <button class="btn-certificacion"
+            onclick="mostrarCertificacion('cert4', this)">
+        📄 Ver certificación
+    </button>
+
+    <div id="cert4" class="pdf-img" style="display:none;">
+        <img src="https://lh3.googleusercontent.com/d/1NfqtFf-EMD96Gsor9D6b67qMp6Gg77Zw" alt="Certificación 4">
+    </div>
+</div>
+<div class="certificacion-item">
+ <h3><center>Sistema de Gestión Antisoborno (ISO 37001 : 2016)</center></h3>
+
+        <p>
+          En AETRYONX S.A.P.I DE C.V. contamos con certificación en Sistema de Gestión Antisoborno (ISO 37001 : 2016), evaluada por ATQ (American Total Quality S.C.) con el certificado número 1192, expedido el 26 de junio de 2026 y vigente hasta el 26 de junio de 2028. Este aval respalda nuestro sistema de gestión aplicado al diseño, desarrollo, integración, comercialización, implementación, operación, soporte técnico y mejora continua de plataformas de software, sistemas inteligentes y soluciones digitales para el monitoreo de variables operativas, detección temprana de fugas, monitoreo de integridad mecánica, confiabilidad operacional, gestión de activos, mantenimiento predictivo, analítica avanzada, inteligencia artificial y transformación digital de instalaciones industriales e infraestructura energética.
+        </p>
+    <button class="btn-certificacion"
+            onclick="mostrarCertificacion('cert5', this)">
+        📄 Ver certificación
+    </button>
+
+    <div id="cert5" class="pdf-img" style="display:none;">
+        <img src="https://lh3.googleusercontent.com/d/15Wo94DjT4Rpag4d4Waq_cMdMvCvHWauk" alt="Certificación 5">
+    </div>
+</div>
+    <div id="contenedorCertificacion" class="pdf-img" style="display: none;">
+        <img
+            src="https://lh3.googleusercontent.com/d/1uQjekf_oITl6fViMpBLnYrcHIHt0oneq"
+            alt="Certificación de registro como proveedor de PEMEX"
+            class="pdf-img-image">
+    </div>
+</section>
         <!-- Sección del Formulario Integrado -->
         <section id="registro" class="card card-registro">
             <h3>¿Quieres conocernos?</h3>
@@ -599,6 +729,29 @@
             btn.textContent = 'Registrarse';
         });
     });
+    function mostrarCertificacion(id, boton) {
+
+    const imagenSeleccionada = document.getElementById(id);
+    const estabaAbierta = imagenSeleccionada.style.display === 'block';
+
+    // Cerrar todas las imágenes
+    document.querySelectorAll('.pdf-img').forEach(imagen => {
+        imagen.style.display = 'none';
+    });
+
+    // Restaurar todos los botones
+    document.querySelectorAll('.btn-certificacion').forEach(btn => {
+        btn.innerHTML = '📄 Ver certificación';
+    });
+
+    // Abrir solamente la seleccionada
+    if (!estabaAbierta) {
+        imagenSeleccionada.style.display = 'block';
+        boton.innerHTML = '✖ Ocultar certificación';
+    }
+}
     </script>
+
+    
 </body>
 </html>
